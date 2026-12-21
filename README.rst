@@ -16,7 +16,7 @@ aas-core-meta
 
 We provide here meta-models for asset administration shell information model written in simplified Python.
 
-For more information and a more abstract overview, please see our design documents: https://aas-core-works.github.io/design-docs/
+For more information and a more abstract overview, please see our design documents: https://eclipse-aascw.github.io/design-docs/
 
 Contributors
 ============
